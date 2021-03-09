@@ -1,4 +1,5 @@
-We will walk through the 3 major steps for creating and releasing an Analysis Project (AnP) through the GMS pipeline.
+**We will walk through the 5 major steps for creating and releasing an Analysis Project (AnP) through the GMS pipeline.**
+<br>. 
 
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP.png)
 
