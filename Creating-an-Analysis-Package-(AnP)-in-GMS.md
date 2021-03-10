@@ -5,10 +5,10 @@
 
 ## Five Parts
 1. Create and view AnP in GMS
-2.
-3.
-4.
-5.
+2. Pull instrument data from LIMS to GMS and add to AnP
+3. Update project config items
+4. Create an environment config item
+5. Release the AnP for auto model creation
 
 ### Setup
 First you need to `gsub` into a GMS shell for access to `genome queries`.  In order to do on compute1 you first need update your `.bashrc` as described [here](https://github.com/genome/genome/wiki/Docker):
@@ -27,13 +27,14 @@ export LSF_COMPUTE_GROUP=compute-$GROUP
 Now you are able to `gsub` into a shell by simply typing `gusb` or `gsub  -G compute-bolton`
 
 ### Create and view AnP in GMS
-
+![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP_1.png)
 To create a new AnP you will use the genome subcommand for Analysis project `
 ```bash
 MY_AnP="HIV_WES"
 genome analysis-project create --environment prod-builder $MY_AnP
 ```
-And you can view your project with command
+
+And you can view your project with command with:
 ```
 genome analysis-project view $MY_AnP
 ```
