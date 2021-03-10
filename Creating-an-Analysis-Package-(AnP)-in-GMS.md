@@ -71,7 +71,8 @@ Now you will see your data in your AnP.
 <br>  
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP_1_2.png)
 
-### 3. Update project config items (#3)
+(#3)
+### 3. Update project config items 
 For more background you can view both the archived [gms](https://github.com/genome/gms/wiki) wiki for compute0 or the new [genome](https://github.com/genome/genome/wiki) wiki for updated compute1 documentation.
 
 #### Helpful links
