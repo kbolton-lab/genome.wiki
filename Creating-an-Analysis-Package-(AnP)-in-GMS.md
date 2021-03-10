@@ -67,7 +67,7 @@ paste0(HIV$instrument_data_id, collapse=",")
 genome analysis-project add-instrument-data $MY_AnP 2903796704,2903796693,2903796626,2903796919,...
 ```
 Now you will see your data in your AnP
-<br>. 
+<br>  
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP_1_2.png)
 
 
