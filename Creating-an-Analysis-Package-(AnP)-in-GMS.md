@@ -17,4 +17,8 @@ First you need to `gsub` into a GMS shell for access to `genome queries`.
 ### Create and view AnP in GMS
 
 
-For more background you can view both the archived [gms](https://github.com/genome/gms/wiki) wiki for compute0 or the 
+For more background you can view both the archived [gms](https://github.com/genome/gms/wiki) wiki for compute0 or the new [genome] wiki for updated compute1 documentation.
+
+#### Helpful links
+- test
+- test3
