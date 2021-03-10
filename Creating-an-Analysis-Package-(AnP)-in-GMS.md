@@ -11,7 +11,11 @@
 5.
 
 ### Setup
-First you need to `gsub` into a GMS shell for access to `genome queries`.
+First you need to `gsub` into a GMS shell for access to `genome queries`.  In order to do on compute1 you first need update your `.bashrc` as described [here](https://github.com/genome/genome/wiki/Docker):
+`export PATH=$PATH:/storage1/fs1/bga/Active/gmsroot/gc2560/core/env/v2/bin
+if [[ -f /gscmnt/gc2560/core/env/v2/bashrc ]]; then
+  source /gscmnt/gc2560/core/env/v2/bashrc
+fi`
 
 
 ### Create and view AnP in GMS
