@@ -34,6 +34,7 @@ To create a new AnP you will use the genome subcommand for Analysis project `
 MY_AnP="HIV_WES"
 genome analysis-project create --environment prod-builder $MY_AnP
 ```
+There are default "config" files to choose in which inside the default config file (see step [3](#3)) there will be a "processing_profile" id that calls a cwl-pipeline.  You 
 
 And you can view your project with command with:
 ```
@@ -70,7 +71,7 @@ Now you will see your data in your AnP.
 <br>  
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP_1_2.png)
 
-
+### 3. Update project config items {#q3}
 For more background you can view both the archived [gms](https://github.com/genome/gms/wiki) wiki for compute0 or the new [genome](https://github.com/genome/genome/wiki) wiki for updated compute1 documentation.
 
 #### Helpful links
