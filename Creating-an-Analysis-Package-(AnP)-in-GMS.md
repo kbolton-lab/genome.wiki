@@ -34,7 +34,9 @@ To create a new AnP you will use the genome subcommand for Analysis project `
 MY_AnP="HIV_WES"
 genome analysis-project create --environment prod-builder $MY_AnP
 ```
-There are default "config" files to choose in which inside the default config file (see step [3](#3-update-project-config-items)) there will be a "processing_profile" id that calls a cwl-pipeline.  You 
+There are default "config" files to choose.  You can add your own config files but (see step [3](#3-update-project-config-items)):
+![](https://github.com/bolton-lab/genome/blob/master/wiki_images/config_select.png)
+More about config files and 
 
 And you can view your project with command with:
 ```
@@ -44,22 +46,22 @@ genome analysis-project view $MY_AnP
 ### 2. Pull instrument data from LIMS to GMS and add to AnP
 First we need to pull the data in from LIMS if not already in GMS.  We can check first to see if the instrument data performed by MGI is in GMS by searching for it.  If it in GMS this will return information and not if only in LIMS:
 ```bash
-instument_id=2903796704
-genome instrument-data list solexa id=$instument_id
+instrument_id=2903796704
+genome instrument-data list solexa id=$instrument_id
 ```
 If the data has not been pulled in to GMS we can pull it in if we know the "work order id":
 ```bash
 work_order=2862316
 /gsc/scripts/opt/genome/bin/genome-site-tgi import-data-for-work-order --work-order-id=$work_order
 ```
-If the data is already in GMS there should be a message telling you this if you run the above command.  Sometimes you may not know the work order id and if you do not have LIMS access you may be able to the work order id with the command below and the work order is in paranthesis.
+If the data is already in GMS there should be a message telling you this if you run the above command.  Sometimes you may not know the work order id and if you do not have LIMS access you may be able to the work order id with the command below and the work order is in parentheses.
 ```bash
-genome project-part list -f entity_id=$instument_id --show project
+genome project-part list -f entity_id=$instrument_id --show project
 ```
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/work_order.png)
 <br>
 <br>
-You are now ready to add your instrument data to your AnP.  This can be done in multiple ways but I find if you have a CSV you can read into R and collapse to a comma separated list and then copy and paste such as:
+You are now ready to add your instrument data to your AnP.  This can be done in multiple ways but I find if you have a CSV of the instrument data you can read into R and collapse to a comma separated list and then copy and paste such as:
 ```R
 HIV <- read.csv("~/Bolton/HIV/id.csv", header=T)
 paste0(HIV$instrument_data_id, collapse=",")
