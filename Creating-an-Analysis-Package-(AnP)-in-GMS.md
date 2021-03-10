@@ -62,8 +62,11 @@ You are now read to add your instrument data to your AnP.  This can be done in m
 HIV <- read.csv("~/Bolton/HIV/id.csv", header=T)
 paste0(HIV$instrument_data_id, collapse=",")
 ```
-
-
+```bash
+genome analysis-project add-instrument-data $MY_AnP 2903796704,2903796693,2903796626,2903796919,...
+```
+Now you will see your data in your AnP
+![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP_1_2.png)
 
 
 For more background you can view both the archived [gms](https://github.com/genome/gms/wiki) wiki for compute0 or the new [genome](https://github.com/genome/genome/wiki) wiki for updated compute1 documentation.
