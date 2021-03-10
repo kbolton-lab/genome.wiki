@@ -58,7 +58,7 @@ genome project-part list -f entity_id=$instument_id --show project
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/work_order.png)
 <br>
 <br>
-You are now ready to add your instrument data to your AnP.  This can be done in multiple ways but I find if you have a CSV you can read into R and collapse to a comma separated list and then copy and paste such as
+You are now ready to add your instrument data to your AnP.  This can be done in multiple ways but I find if you have a CSV you can read into R and collapse to a comma separated list and then copy and paste such as:
 ```R
 HIV <- read.csv("~/Bolton/HIV/id.csv", header=T)
 paste0(HIV$instrument_data_id, collapse=",")
@@ -66,7 +66,7 @@ paste0(HIV$instrument_data_id, collapse=",")
 ```bash
 genome analysis-project add-instrument-data $MY_AnP 2903796704,2903796693,2903796626,2903796919,...
 ```
-Now you will see your data in your AnP
+Now you will see your data in your AnP.
 <br>  
 ![](https://github.com/bolton-lab/genome/blob/master/wiki_images/AnP_1_2.png)
 
